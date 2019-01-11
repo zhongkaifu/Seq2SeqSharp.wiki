@@ -12,6 +12,7 @@ Running on both CPU (Intel MKL lib) and GPU (CUDA)
 Support multi-GPUs  
 Mini-batch  
 Dropout  
+RMSProp optmization  
 Pre-trained model  
 Auto data shuffling  
 Auto vocabulary building  
@@ -43,6 +44,9 @@ Note that:
   2) Txt2Vec for external embedding model building can get downloaded from https://github.com/zhongkaifu/Txt2Vec  
 
 Example: Seq2SeqConsole.exe -TaskName train -WordVectorSize 1024 -HiddenSize 1024 -LearningRate 0.001 -Depth 2 -TrainCorpusPath .\corpus -ModelFilePath nmt.model -SrcLang enu -TgtLang chs -ArchType 0 -DeviceIds 0,1,2,3  
+
+Here is a snapshot while Seq2SeqSharp is encoding a new model.  
+[[https://github.com/zhongkaifu/Seq2SeqSharp/blob/master/Seq2SeqSharp_Snapshot.JPG|alt=octocat]]
 
 Here is the command line to test models  
 **Seq2SeqConsole.exe -TaskName test [parameters...]**  
